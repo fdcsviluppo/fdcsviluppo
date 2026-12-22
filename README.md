@@ -5,6 +5,7 @@ Utility Windows e app Android **gratuite**, **senza pubblicità**, **offline-fir
 
 [![Sito Web](https://img.shields.io/badge/Sito_Web-fdcsviluppo.github.io-0078D4?style=flat-square&logo=googlechrome&logoColor=white)](https://fdcsviluppo.github.io/)
 [![Facebook](https://img.shields.io/badge/Facebook-fdc.sviluppo-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/fdc.sviluppo)
+[![YouTube](https://img.shields.io/badge/YouTube-@fdcsviluppo-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@fdcsviluppo)
 [![Email](https://img.shields.io/badge/Email-fildek83%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fildek83@gmail.com)
 
 ---
